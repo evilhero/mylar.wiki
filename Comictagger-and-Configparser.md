@@ -1,1 +1,0 @@
-Can someone help and provide instructions on how to install configparser and how to setup comictagger? I am running Mylar from a Mac 
