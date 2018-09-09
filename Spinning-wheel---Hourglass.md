@@ -1,0 +1,1 @@
+The simple fix for this is to access the mylar page for the comic, and click "Refresh Comic". Give it a moment or two. If you still experience the issue, you may need to ask for help here or at http://forum.mylarcomics.com.
