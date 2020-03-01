@@ -6,4 +6,6 @@
 [Install Mylar on Ubuntu with Upstart Script](http://www.htpcguides.com/install-mylar-ubuntu-usenet-comics/)
 ## Raspberry Pi (RaspBian)
 [Install Mylar on Raspberry Pi with Upstart Script](http://www.htpcguides.com/install-mylar-raspberry-pi-usenet-torrent-comics/)
+## FreeNAS 
+[How to install Mylar3 in a FreeNAS iocage jail](https://psychogun.github.io/docs/freenas/Mylar3-in-a-FreeNAS-iocage-jail/)
 
